@@ -1,8 +1,8 @@
 {
   "app": {
-    "name": "Alternanite",
+    "name": "App Ranking",
     "version": "1.0.0",
-    "description": "Alternative app store for discovering apps and alternatives"
+    "description": "App ranking is store for discovering apps and games"
   },
   "user": {
     "points": 100,
