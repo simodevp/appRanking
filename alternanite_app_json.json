@@ -1,0 +1,136 @@
+{
+  "app": {
+    "name": "Alternanite",
+    "version": "1.0.0",
+    "description": "Alternative app store for discovering apps and alternatives"
+  },
+  "user": {
+    "points": 100,
+    "achievements": [
+      { "id": "first_comment", "title": "First comment", "icon": "heart", "completed": true },
+      { "id": "ten_reviews", "title": "10 reviews", "icon": "circle", "completed": true },
+      { "id": "five_alternatives", "title": "5 alternatives", "icon": "circle", "completed": true }
+    ]
+  },
+  "categories": [
+    { "id": "rpg", "name": "RPG", "icon": "game-controller" },
+    { "id": "action", "name": "Action", "icon": "zap" },
+    { "id": "offline", "name": "Offline", "icon": "wifi-off" },
+    { "id": "productivity", "name": "Productivity", "icon": "briefcase" },
+    { "id": "study", "name": "Study", "icon": "book" },
+    { "id": "deeer", "name": "Deeer", "icon": "bookmark" }
+  ],
+  "navigation": [
+    { "id": "games", "name": "Games", "active": false },
+    { "id": "apps", "name": "Apps", "active": true },
+    { "id": "alternatives", "name": "Alternatives", "active": false },
+    { "id": "trend", "name": "Trend", "active": false },
+    { "id": "community", "name": "Community", "active": false }
+  ],
+  "sections": {
+    "top_10_this_week": {
+      "title": "Top 10 this week",
+      "apps": [
+        { "id": "app_1", "name": "Featured App 1", "icon": "placeholder_icon.png", "rating": 4.5, "downloads": 1000000 },
+        { "id": "app_2", "name": "Featured App 2", "icon": "placeholder_icon.png", "rating": 4.5, "downloads": 1000000 },
+        { "id": "app_3", "name": "Featured App 3", "icon": "placeholder_icon.png", "rating": 4.5, "downloads": 1000000 },
+        { "id": "app_4", "name": "Featured App 4", "icon": "placeholder_icon.png", "rating": 4.2, "downloads": 850000 }
+      ]
+    },
+    "most_downloaded": {
+      "title": "Most downloaded",
+      "apps": [
+        { "id": "app_5", "name": "Popular App 1", "icon": "placeholder_icon.png", "rating": 4.7, "downloads": 5000000 },
+        { "id": "app_6", "name": "Popular App 2", "icon": "placeholder_icon.png", "rating": 4.3, "downloads": 3500000 }
+      ]
+    }
+  },
+  "app_details": {
+    "sample_app": {
+      "id": "app_7",
+      "name": "Sample App",
+      "description": "A sample application for demonstration",
+      "rating": 4.7,
+      "total_ratings": 1520,
+      "screenshots": ["screenshot1.png", "screenshot2.png", "screenshot3.png"],
+      "category": "productivity",
+      "size": "25.6 MB",
+      "version": "2.1.0",
+      "developer": "Sample Developer",
+      "features": ["Fast and reliable", "User-friendly interface", "Offline support", "Regular updates"]
+    }
+  },
+  "alternatives": [
+    { "id": "app_8", "name": "Alternative App 1", "description": "Great alternative with similar features", "rating": 4.2, "category": "productivity", "original_app": "app_7" },
+    { "id": "app_9", "name": "Alternative App 2", "description": "Great alternative with similar features", "rating": 4.5, "category": "Edication", "original_app": "app_7" },
+    { "id": "app_10", "name": "Alternative App 3", "description": "Great alternative with similar features", "rating": 4.9, "category": "Utilities", "original_app": "app_7" }
+  ],
+  "community": {
+    "posts": [
+      {
+        "id": "post1",
+        "user": { "name": "User1", "avatar": "user1_avatar.png" },
+        "content": "Great app recommendation! Has anyone tried the latest update?",
+        "timestamp": "2025-09-22T10:30:00Z",
+        "likes": 15,
+        "comments": 3
+      },
+      {
+        "id": "post2",
+        "user": { "name": "User2", "avatar": "user2_avatar.png" },
+        "content": "Try this new app that help user to do they tasks easly with no payment needed, I really like it recommended.",
+        "timestamp": "2025-09-22T10:30:00Z",
+        "likes": 100,
+        "comments": 33
+      }
+    ]
+  },
+
+  "rpg": [
+    { "id": "app_11", "name": "Epic Quest", "icon": "rpg_icon1.png", "rating": 4.6, "developer": "RPG Studio" },
+    { "id": "app_12", "name": "Dragon Realm", "icon": "rpg_icon2.png", "rating": 4.8, "developer": "FantasyWorks" },
+    { "id": "app_13", "name": "Knight’s Journey", "icon": "rpg_icon3.png", "rating": 4.4, "developer": "MedievalSoft" },
+    { "id": "app_14", "name": "Mystic Legends", "icon": "rpg_icon4.png", "rating": 4.7, "developer": "Arcane Games" },
+    { "id": "app_15", "name": "Heroic Tales", "icon": "rpg_icon5.png", "rating": 4.3, "developer": "QuestMakers" }
+  ],
+
+  "action": [
+    { "id": "app_16", "name": "Battle Arena", "icon": "action_icon1.png", "rating": 4.4, "developer": "ActionWorks" },
+    { "id": "app_17", "name": "Street Fighter X", "icon": "action_icon2.png", "rating": 4.6, "developer": "FighterLab" },
+    { "id": "app_18", "name": "Zombie Rush", "icon": "action_icon3.png", "rating": 4.2, "developer": "HorrorPlay" },
+    { "id": "app_19", "name": "Gun Storm", "icon": "action_icon4.png", "rating": 4.5, "developer": "ShooterWorks" },
+    { "id": "app_20", "name": "Ninja Dash", "icon": "action_icon5.png", "rating": 4.7, "developer": "Samurai Studio" }
+  ],
+
+  "offline": [
+    { "id": "app_21", "name": "Offline Notes", "icon": "offline_icon1.png", "rating": 4.2, "developer": "NoteTech" },
+    { "id": "app_22", "name": "Pocket Music", "icon": "offline_icon2.png", "rating": 4.4, "developer": "SoundWave" },
+    { "id": "app_23", "name": "Travel Maps", "icon": "offline_icon3.png", "rating": 4.6, "developer": "Mapify" },
+    { "id": "app_24", "name": "Daily Journal", "icon": "offline_icon4.png", "rating": 4.5, "developer": "WriteSoft" },
+    { "id": "app_25", "name": "Photo Vault", "icon": "offline_icon5.png", "rating": 4.3, "developer": "SecurePix" }
+  ],
+
+  "productivity": [
+    { "id": "app_26", "name": "PDF Editor", "icon": "prod_icon1.png", "rating": 4.5, "developer": "DocSoft" },
+    { "id": "app_27", "name": "Task Manager", "icon": "prod_icon2.png", "rating": 4.7, "developer": "Productive Labs" },
+    { "id": "app_28", "name": "Time Tracker", "icon": "prod_icon3.png", "rating": 4.4, "developer": "Clockify" },
+    { "id": "app_29", "name": "File Organizer", "icon": "prod_icon4.png", "rating": 4.6, "developer": "Sortify" },
+    { "id": "app_30", "name": "Focus Timer", "icon": "prod_icon5.png", "rating": 4.8, "developer": "PomodoroTech" }
+  ],
+
+  "study": [
+    { "id": "app_31", "name": "Flashcard Master", "icon": "study_icon1.png", "rating": 4.7, "developer": "EduLab" },
+    { "id": "app_32", "name": "Math Genius", "icon": "study_icon2.png", "rating": 4.5, "developer": "BrainyApps" },
+    { "id": "app_33", "name": "Language Buddy", "icon": "study_icon3.png", "rating": 4.8, "developer": "LinguaWorks" },
+    { "id": "app_34", "name": "Exam Prep", "icon": "study_icon4.png", "rating": 4.6, "developer": "SmartPrep" },
+    { "id": "app_35", "name": "Chemistry Lab", "icon": "study_icon5.png", "rating": 4.4, "developer": "ScienceTech" }
+  ],
+
+  "deeer": [
+    { "id": "app_36", "name": "Deeer Simulator", "icon": "deer_icon1.png", "rating": 4.3, "developer": "WildGames" },
+    { "id": "app_37", "name": "Crazy Deer Run", "icon": "deer_icon2.png", "rating": 4.1, "developer": "FunPlay" },
+    { "id": "app_38", "name": "Forest Escape", "icon": "deer_icon3.png", "rating": 4.4, "developer": "AdventureSoft" },
+    { "id": "app_39", "name": "Jumping Antlers", "icon": "deer_icon4.png", "rating": 4.2, "developer": "ArcadeWorks" },
+    { "id": "app_40", "name": "Wildlife Adventures", "icon": "deer_icon5.png", "rating": 4.6, "developer": "NaturePlay" }
+  ]
+}
